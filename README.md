@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey there! 👋 I'm Raj Singh
 
-<!--
-**RajSingha143/RajSingha143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Developer in Progress | QA Tester | Aspiring AI Engineer
 
-Here are some ideas to get you started:
+I'm passionate about technology, software development, automation, and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning and building practical projects using Python and AI technologies.
+
+## 🚀 About Me
+
+- 💻 Interested in Python Development and AI Engineering
+- 🧪 Background in Software Testing and Quality Assurance
+- 🐍 Learning Python and building real-world projects
+- 🤖 Exploring Generative AI, LLMs and LangChain
+- 📚 Believe in learning by building projects
+
+## 📂 Featured Projects
+
+- [GitHub Repository Privacy Manager](https://github.com/RajSingha143/github-repository-manager) – Python automation using GitHub API.
+
+## 🎯 Current Goals
+
+- Improve Python programming skills
+- Build AI-powered applications
+- Learn API integration and automation
+- Become an AI Engineer
+
+## 🤝 Connect With Me
+
+- GitHub: [@RajSingha143](https://github.com/RajSingha143)
+
+---
+
+⭐ Thanks for visiting my profile!
